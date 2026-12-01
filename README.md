@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2396-strictly-palindromic-number](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/2396-strictly-palindromic-number) |
 | [2409-count-days-spent-together](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/2409-count-days-spent-together) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0350-intersection-of-two-arrays-ii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -286,4 +288,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
