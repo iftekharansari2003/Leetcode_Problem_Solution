@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3895-count-digit-appearances](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3895-count-digit-appearances) |
+| [3959-check-good-integer](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3959-check-good-integer) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3701-compute-alternating-sum) |
 | [3925-concatenate-array-with-reverse](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/iftekharansari2003/Leetcode_Problem_Solution/tree/master/3959-check-good-integer) |
 ## Matrix
 |  |
 | ------- |
